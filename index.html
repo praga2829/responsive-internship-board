@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Find internships by role, location, and work type." />
+  <title>InternBoard | Discover Internships</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">I</span> intern<span>board</span></a>
+    <nav aria-label="Main navigation">
+      <a class="active" href="#jobs">Find internships</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="post-btn" href="#jobs">Explore roles <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR NEXT OPPORTUNITY STARTS HERE</p>
+        <h1>Find an internship.<br><span>Build your future.</span></h1>
+        <p class="hero-text">Explore opportunities, learn new skills, and take the next step in your career.</p>
+        <a class="primary-btn" href="#jobs">Browse internships <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-art" aria-label="Career growth illustration" role="img">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="art-card"><span class="art-icon">✦</span><strong>New opportunities</strong><small>Discover. Apply. Grow.</small></div>
+        <div class="floating-tag tag-top">✓ Skill building</div>
+        <div class="floating-tag tag-bottom">↗ Career growth</div>
+      </div>
+    </section>
+
+    <section class="jobs-section" id="jobs">
+      <div class="section-heading">
+        <div><p class="eyebrow">OPPORTUNITIES FOR YOU</p><h2>Explore internships</h2></div>
+        <p class="results-label"><strong id="result-count">6</strong> opportunities</p>
+      </div>
+      <div class="filters">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search role, company or skill..." /></label>
+        <label class="select-wrap"><span class="sr-only">Category</span><select id="category"><option value="all">All categories</option><option value="Development">Development</option><option value="Design">Design</option><option value="Data">Data</option><option value="Marketing">Marketing</option></select></label>
+        <label class="select-wrap"><span class="sr-only">Work mode</span><select id="work-mode"><option value="all">All work modes</option><option value="Remote">Remote</option><option value="Hybrid">Hybrid</option><option value="On-site">On-site</option></select></label>
+      </div>
+      <div class="job-grid" id="job-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>No internships match your search. Try another keyword or filter.</p>
+    </section>
+
+    <section class="how-section" id="how-it-works">
+      <p class="eyebrow">SIMPLE STEPS</p><h2>How it works</h2>
+      <div class="steps">
+        <article><span>01</span><h3>Explore</h3><p>Search opportunities that match your interests and skills.</p></article>
+        <article><span>02</span><h3>Review</h3><p>Check the role, work mode, duration, and requirements.</p></article>
+        <article><span>03</span><h3>Apply</h3><p>Follow the application instructions provided by the employer.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="about"><a class="brand" href="#home"><span class="brand-mark">I</span> intern<span>board</span></a><p>A student project demo. Sample listings are for demonstration only.</p><p>© <span id="year"></span> InternBoard</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
